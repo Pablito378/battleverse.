@@ -1,4 +1,5 @@
-name": "Battleverse",
+{
+  "name": "Battleverse",
   "short_name": "Battleverse",
   "start_url": "./",
   "scope": "./",
